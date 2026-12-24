@@ -62,6 +62,7 @@ RhythmDictation.com stands out as a **market leader in rhythm training**: its ex
 | [Auralia & Musition for Schools](https://www.risingsoftware.com/education/) – Full LMS integration, custom syllabi, detailed reports. |
 | [MusicTheory.net – Exercise Customizer](https://www.musictheory.net/exercises) – Generate shareable custom drills (free). |
 | [RhythmDictation.com](https://rhythmdictation.com) – Assign specific dictation IDs/levels as homework or in‑class drills. |
+| [LoopBatch Metronome](https://audiobpmcalculator.com/metronome/) – Keep a steady pulse while switching the downbeat accent between groups of three and four (free). |
 
 ---
 
